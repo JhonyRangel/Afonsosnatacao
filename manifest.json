@@ -1,0 +1,10 @@
+
+{
+"name":"Controle de Presença",
+"short_name":"Presença",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#ffffff",
+"theme_color":"#2ecc71",
+"orientation":"portrait"
+}

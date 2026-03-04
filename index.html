@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Controle de Presença</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Controle de Presença</h1>
+</header>
+
+<div class="container">
+
+<label>Data:</label>
+<input type="date" id="data">
+
+<table>
+<thead>
+<tr>
+<th>Aluno</th>
+<th>Horário</th>
+<th>Presença</th>
+</tr>
+</thead>
+
+<tbody id="listaAlunos"></tbody>
+
+</table>
+
+<button onclick="salvar()">Salvar Presença</button>
+<button onclick="verRelatorio()">Ver Relatório</button>
+
+<div id="relatorio"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+ navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
